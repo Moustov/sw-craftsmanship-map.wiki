@@ -1,5 +1,6 @@
 # Unit testing
- * [Plain Old Unit Test]
+ * [Plain Old Unit Test](https://github.com/Moustov/sw-craftsmanship-map/wiki/Plain-Old-Unit-Test)
+ * [Mutation Testing]
  * [FIRST mnemonic]
  * [Kent Beck’s TDD]
  * [Three laws of TDD](https://github.com/Moustov/sw-craftsmanship-map/wiki/Three-laws-of-TDD)
