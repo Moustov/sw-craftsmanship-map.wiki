@@ -1,0 +1,1 @@
+* https://blog.cleancoder.com/uncle-bob/2013/05/27/TheTransformationPriorityPremise.html
