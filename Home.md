@@ -2,6 +2,7 @@ Welcome to the sw-craftsmanship-map wiki!
 
 ### :books: Books
 
+* [Software Craftsmanship: The New Imperative](https://www.amazon.fr/Software-Craftsmanship-Imperative-Pete-McBreen/dp/0201733862)
 * [The Software Craftsman: Professionalism, Pragmatism, Pride](http://www.amazon.com/Software-Craftsman-Professionalism-Pragmatism-Robert/dp/0134052501)
 * [The Pragmatic Programmer: From Journeyman to Master](https://pragprog.com/titles/tpp20/the-pragmatic-programmer-20th-anniversary-edition/)
 * [Software Craftsmanship: The New Imperative](http://www.amazon.com/exec/obidos/ASIN/0201733862)
