@@ -10,3 +10,5 @@
  * [Transformation Priority Premise - TPP](https://github.com/Moustov/sw-craftsmanship-map/wiki/Transformation-Priority-Premise)
  * [Kent Beck’s TCR](https://github.com/Moustov/sw-craftsmanship-map/wiki/%22Test-&-Commit-%7C-Revert%22-(TCR))
  * [Triangulation refactoring](https://github.com/Moustov/sw-craftsmanship-map/wiki/Triangulation-refactoring)
+# Architecture Principles
+ * [SOLID]
