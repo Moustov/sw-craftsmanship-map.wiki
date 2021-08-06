@@ -2,6 +2,7 @@
  * [Plain Old Unit Test](https://github.com/Moustov/sw-craftsmanship-map/wiki/Plain-Old-Unit-Test)
  * [Mutation Testing](https://github.com/Moustov/sw-craftsmanship-map/wiki/Mutation-Testing)
  * [FIRST mnemonic]
+ * [Test First](https://github.com/Moustov/sw-craftsmanship-map/wiki/Test-First)
  * [Kent Beck’s TDD]
  * [Three laws of TDD](https://github.com/Moustov/sw-craftsmanship-map/wiki/Three-laws-of-TDD)
  * [TDD London School]
