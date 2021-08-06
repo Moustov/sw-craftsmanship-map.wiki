@@ -1,3 +1,9 @@
 # Unit testing
+ * [Plain Old Unit Test]
+ * [FIRST mnemonic]
+ * [Kent Beck’s TDD]
  * [Three laws of TDD](https://github.com/Moustov/sw-craftsmanship-map/wiki/Three-laws-of-TDD)
+ * [TDD London School]
+ * [Detroit school TDD]
  * [Transformation Priority Premise - TPP](https://github.com/Moustov/sw-craftsmanship-map/wiki/Transformation-Priority-Premise)
+ * [Kent Beck’s TCR]
