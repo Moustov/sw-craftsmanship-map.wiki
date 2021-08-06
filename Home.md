@@ -30,6 +30,7 @@ Welcome to the sw-craftsmanship-map wiki!
 * [Team Geek: A Software Developer's Guide to Working Well with Others](http://www.amazon.com/Team-Geek-Software-Developers-Working/dp/1449302440)
 * [Coding: On Software Design Process](https://www.amazon.com/Coding-Software-Process-Jonathan-Locke/dp/0615404820)
 * [Software Craftsmanship - L'art du code et de l'agilité technique en entreprise](https://www.editions-eni.fr/livre/software-craftsmanship-l-art-du-code-et-de-l-agilite-technique-en-entreprise-9782409021534) (🇫🇷)
+* [Test-Driven Development by Example](https://www.amazon.fr/Test-Driven-Development-Kent-Beck/dp/0321146530)
 ### :memo: Articles
 
 * [Becoming Software Craftsmen - Ben Linders](http://www.infoq.com/news/2014/11/becoming-software-craftsmen)
