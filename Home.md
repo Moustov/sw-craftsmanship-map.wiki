@@ -41,6 +41,7 @@ Welcome to the sw-craftsmanship-map wiki!
 * [Enough With The Software Holy Wars! - Jason Gorman](http://www.codemanship.co.uk/parlezuml/blog/?postid=992)
 * [The Thing of Software Development - Michael Feathers](http://michaelfeathers.typepad.com/michael_feathers_blog/2011/01/the-thing-of-software-development.html)
 * [Zen and the art of software development - Sean Hanly](http://www.bcs.org/content/ConWebDoc/6631)
+* [History of testing](http://www.testingreferences.com/testinghistory.php)
 
 ### :movie_camera: Presentations
 
