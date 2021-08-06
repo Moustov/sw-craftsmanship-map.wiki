@@ -5,7 +5,7 @@
  * [Test First](https://github.com/Moustov/sw-craftsmanship-map/wiki/Test-First)
  * [Kent Beck’s TDD](https://github.com/Moustov/sw-craftsmanship-map/wiki/Test-Driven-Development-(TDD))
  * [Three laws of TDD](https://github.com/Moustov/sw-craftsmanship-map/wiki/Three-laws-of-TDD)
- * [TDD London School]
+ * [TDD London School](https://github.com/Moustov/sw-craftsmanship-map/wiki/TDD---London-school)
  * [Detroit school TDD]
  * [Transformation Priority Premise - TPP](https://github.com/Moustov/sw-craftsmanship-map/wiki/Transformation-Priority-Premise)
  * [Kent Beck’s TCR](https://github.com/Moustov/sw-craftsmanship-map/wiki/%22Test-&-Commit-%7C-Revert%22-(TCR))
