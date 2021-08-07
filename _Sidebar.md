@@ -13,7 +13,7 @@
 # Architecture Principles
  * [SOLID](https://github.com/Moustov/sw-craftsmanship-map/wiki/SOLID-Principles)
  * [Law of Demeter (LoD)](https://github.com/Moustov/sw-craftsmanship-map/wiki/Law-of-Demeter-(LoD))
- * [Keep It Simple Stupid (KISS)]
+ * [Keep It Simple Stupid (KISS)](https://github.com/Moustov/sw-craftsmanship-map/wiki/Keep-It-Simple-Stupid-(KISS))
  * [Don't Repeat Yourself (DRY)]
  * [Fail Fast (FF)]
  * [Gall's Law]
