@@ -12,6 +12,14 @@
  * [Triangulation refactoring](https://github.com/Moustov/sw-craftsmanship-map/wiki/Triangulation-refactoring)
 # Architecture Principles
  * [SOLID](https://github.com/Moustov/sw-craftsmanship-map/wiki/SOLID-Principles)
+ * [Law of Demeter (LoD)]
+ * [Keep It Simple Stupid (KISS)]
+ * [Don't Repeat Yourself (DRY)]
+ * [Fail Fast (FF)]
+ * [Gall's Law]
+ * [Principle Of Least Astonishment (PLA)]
+ * [Miller's Law]
+ * [You Ain T Gonna Need It (YAGNI)]
 # Agile modeling
  * [Model Storming]
  * [Set-Based Design]
