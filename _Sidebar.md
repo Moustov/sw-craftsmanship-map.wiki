@@ -12,3 +12,11 @@
  * [Triangulation refactoring](https://github.com/Moustov/sw-craftsmanship-map/wiki/Triangulation-refactoring)
 # Architecture Principles
  * [SOLID](https://github.com/Moustov/sw-craftsmanship-map/wiki/SOLID-Principles)
+# Agile modeling
+ * [Model Storming]
+ * [Set-Based Design]
+ * [Hexagonal Architecture]
+ * [Clean Architecture]
+ * [MBSE]
+ * [Architecture Decision Records]
+ * [Architecture Runway]
