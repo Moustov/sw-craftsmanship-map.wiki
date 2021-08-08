@@ -15,7 +15,6 @@
    * [Law of Demeter (LoD)](https://github.com/Moustov/sw-craftsmanship-map/wiki/Law-of-Demeter-(LoD))
    * [Fail Fast (FF)](https://github.com/Moustov/sw-craftsmanship-map/wiki/Fail-Fast-(FF))
    * [Gall's Law](https://github.com/Moustov/sw-craftsmanship-map/wiki/Gall's-Law)
-   * [Miller's Law]
    * [You Ain T Gonna Need It (YAGNI)]
    * [Principle Of Least Astonishment (PLA)]
    * [Keep It Simple Stupid (KISS)](https://github.com/Moustov/sw-craftsmanship-map/wiki/Keep-It-Simple-Stupid-(KISS))
