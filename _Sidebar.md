@@ -13,14 +13,20 @@
 # Architecture Principles
  * [SOLID](https://github.com/Moustov/sw-craftsmanship-map/wiki/SOLID-Principles)
  * [Law of Demeter (LoD)](https://github.com/Moustov/sw-craftsmanship-map/wiki/Law-of-Demeter-(LoD))
- * [Keep It Simple Stupid (KISS)](https://github.com/Moustov/sw-craftsmanship-map/wiki/Keep-It-Simple-Stupid-(KISS))
- * [Don't Repeat Yourself (DRY)](https://github.com/Moustov/sw-craftsmanship-map/wiki/Don't-Repeat-Yourself-(DRY))
- * [More Is More Complex (MIMC) / Less is more](https://github.com/Moustov/sw-craftsmanship-map/wiki/More-Is-More-Complex-(MIMC)---Less-is-more)
  * [Fail Fast (FF)]
  * [Gall's Law]
- * [Principle Of Least Astonishment (PLA)]
  * [Miller's Law]
  * [You Ain T Gonna Need It (YAGNI)]
+ * [Principle Of Least Astonishment (PLA)]
+  ## General Principles 
+   * [Keep It Simple Stupid (KISS)](https://github.com/Moustov/sw-craftsmanship-map/wiki/Keep-It-Simple-Stupid-(KISS))
+   * [Don't Repeat Yourself (DRY)](https://github.com/Moustov/sw-craftsmanship-map/wiki/Don't-Repeat-Yourself-(DRY))
+   * [More Is More Complex (MIMC) / Less is more](https://github.com/Moustov/sw-craftsmanship-map/wiki/More-Is-More-Complex-(MIMC)---Less-is-more)
+   * [Generalization Principle (GP)]
+   * [Rule of Explicitness (RoE)]
+  ## Modularization Principles
+  ## Interface Design Principles 
+  ## Internal Module Design Principles
 # Agile modeling
  * [Model Storming]
  * [Set-Based Design]
