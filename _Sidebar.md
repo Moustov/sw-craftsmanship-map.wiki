@@ -20,7 +20,7 @@
    * [Keep It Simple Stupid (KISS)](https://github.com/Moustov/sw-craftsmanship-map/wiki/Keep-It-Simple-Stupid-(KISS))
    * [Don't Repeat Yourself (DRY)](https://github.com/Moustov/sw-craftsmanship-map/wiki/Don't-Repeat-Yourself-(DRY))
    * [More Is More Complex (MIMC) / Less is more / Miller's Law](https://github.com/Moustov/sw-craftsmanship-map/wiki/More-Is-More-Complex-(MIMC)---Less-is-more)
-   * [Generalization Principle (GP)]
+   * [Generalization Principle (GP)](https://github.com/Moustov/sw-craftsmanship-map/wiki/Generalization-Principle-(GP))
    * [Rule of Explicitness (RoE)]
   ## Modularization Principles
    * [Model Principle (MP)]
