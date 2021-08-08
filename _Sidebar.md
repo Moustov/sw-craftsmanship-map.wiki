@@ -13,7 +13,7 @@
 # Architecture Principles
  * [SOLID](https://github.com/Moustov/sw-craftsmanship-map/wiki/SOLID-Principles)
  * [Law of Demeter (LoD)](https://github.com/Moustov/sw-craftsmanship-map/wiki/Law-of-Demeter-(LoD))
- * [Fail Fast (FF)]
+ * [Fail Fast (FF)](https://github.com/Moustov/sw-craftsmanship-map/wiki/Fail-Fast-(FF))
  * [Gall's Law]
  * [Miller's Law]
  * [You Ain T Gonna Need It (YAGNI)]
