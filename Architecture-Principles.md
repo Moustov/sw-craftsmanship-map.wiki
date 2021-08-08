@@ -10,7 +10,7 @@
      * https://blog.jacobsdata.com/2020/01/27/basic-concepts-of-software-design-and-architecture
      * http://principles-wiki.net/principles:postel_s_law
    * [Persistence Ignorance] https://blog.jacobsdata.com/2020/01/27/basic-concepts-of-software-design-and-architecture
-   * [Generalization Principle (GP)](https://github.com/Moustov/sw-craftsmanship-map/wiki/Generalization-Principle-(GP))
+   * [Generalization Principle (GP)]/[Abstractions Live Longer Than Details](https://github.com/Moustov/sw-craftsmanship-map/wiki/Generalization-Principle-(GP))
    * [Rule of Explicitness (RoE)] vs [Convention Over Configuration] https://blog.jacobsdata.com/2020/01/27/basic-concepts-of-software-design-and-architecture
    * The "Least" principles
      * [The principle of Least Effort] https://towardsdatascience.com/5-key-principles-of-software-architecture-e5379cb10fd5
