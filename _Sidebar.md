@@ -15,6 +15,7 @@
  * [Law of Demeter (LoD)](https://github.com/Moustov/sw-craftsmanship-map/wiki/Law-of-Demeter-(LoD))
  * [Keep It Simple Stupid (KISS)](https://github.com/Moustov/sw-craftsmanship-map/wiki/Keep-It-Simple-Stupid-(KISS))
  * [Don't Repeat Yourself (DRY)](https://github.com/Moustov/sw-craftsmanship-map/wiki/Don't-Repeat-Yourself-(DRY))
+ * [More Is More Complex (MIMC) / Less is more](https://github.com/Moustov/sw-craftsmanship-map/wiki/More-Is-More-Complex-(MIMC)---Less-is-more)
  * [Fail Fast (FF)]
  * [Gall's Law]
  * [Principle Of Least Astonishment (PLA)]
