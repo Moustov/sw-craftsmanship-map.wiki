@@ -14,7 +14,7 @@
   ## General Principles 
    * [Law of Demeter (LoD)](https://github.com/Moustov/sw-craftsmanship-map/wiki/Law-of-Demeter-(LoD))
    * [Fail Fast (FF)](https://github.com/Moustov/sw-craftsmanship-map/wiki/Fail-Fast-(FF))
-   * [Gall's Law]
+   * [Gall's Law](https://github.com/Moustov/sw-craftsmanship-map/wiki/Gall's-Law)
    * [Miller's Law]
    * [You Ain T Gonna Need It (YAGNI)]
    * [Principle Of Least Astonishment (PLA)]
