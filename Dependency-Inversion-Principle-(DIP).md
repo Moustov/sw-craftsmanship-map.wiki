@@ -1,0 +1,1 @@
+* http://principles-wiki.net/principles:dependency_inversion_principle
