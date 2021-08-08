@@ -2,7 +2,7 @@
    * [Law of Demeter (LoD)](https://github.com/Moustov/sw-craftsmanship-map/wiki/Law-of-Demeter-(LoD))
    * [Fail Fast (FF)](https://github.com/Moustov/sw-craftsmanship-map/wiki/Fail-Fast-(FF))
    * [Gall's Law](https://github.com/Moustov/sw-craftsmanship-map/wiki/Gall's-Law)
-   * [You Ain't Gonna Need It (YAGNI)]
+   * [You Ain't Gonna Need It (YAGNI)](https://github.com/Moustov/sw-craftsmanship-map/wiki/You-Ain't-Gonna-Need-It-(YAGNI))
    * [Keep It Simple Stupid (KISS)](https://github.com/Moustov/sw-craftsmanship-map/wiki/Keep-It-Simple-Stupid-(KISS))
    * [Don't Repeat Yourself (DRY)](https://github.com/Moustov/sw-craftsmanship-map/wiki/Don't-Repeat-Yourself-(DRY))
    * [More Is More Complex (MIMC) / Less is more / Miller's Law](https://github.com/Moustov/sw-craftsmanship-map/wiki/More-Is-More-Complex-(MIMC)---Less-is-more)
