@@ -11,14 +11,13 @@
  * [Kent Beck’s TCR](https://github.com/Moustov/sw-craftsmanship-map/wiki/%22Test-&-Commit-%7C-Revert%22-(TCR))
  * [Triangulation refactoring](https://github.com/Moustov/sw-craftsmanship-map/wiki/Triangulation-refactoring)
 # Architecture Principles
- * [SOLID](https://github.com/Moustov/sw-craftsmanship-map/wiki/SOLID-Principles)
- * [Law of Demeter (LoD)](https://github.com/Moustov/sw-craftsmanship-map/wiki/Law-of-Demeter-(LoD))
- * [Fail Fast (FF)](https://github.com/Moustov/sw-craftsmanship-map/wiki/Fail-Fast-(FF))
- * [Gall's Law]
- * [Miller's Law]
- * [You Ain T Gonna Need It (YAGNI)]
- * [Principle Of Least Astonishment (PLA)]
   ## General Principles 
+   * [Law of Demeter (LoD)](https://github.com/Moustov/sw-craftsmanship-map/wiki/Law-of-Demeter-(LoD))
+   * [Fail Fast (FF)](https://github.com/Moustov/sw-craftsmanship-map/wiki/Fail-Fast-(FF))
+   * [Gall's Law]
+   * [Miller's Law]
+   * [You Ain T Gonna Need It (YAGNI)]
+   * [Principle Of Least Astonishment (PLA)]
    * [Keep It Simple Stupid (KISS)](https://github.com/Moustov/sw-craftsmanship-map/wiki/Keep-It-Simple-Stupid-(KISS))
    * [Don't Repeat Yourself (DRY)](https://github.com/Moustov/sw-craftsmanship-map/wiki/Don't-Repeat-Yourself-(DRY))
    * [More Is More Complex (MIMC) / Less is more](https://github.com/Moustov/sw-craftsmanship-map/wiki/More-Is-More-Complex-(MIMC)---Less-is-more)
@@ -28,6 +27,7 @@
    * [Model Principle (MP)]
    * [High Cohesion (HC)]
    * [Encapsulate the Concept that Varies (ECV)]
+   * [SOLID](https://github.com/Moustov/sw-craftsmanship-map/wiki/SOLID-Principles)
   ## Interface Design Principles 
    * [Easy To Use And Hard To Misuse (EUHM)]
    * [Principle Of Least Surprise (PLS)]
