@@ -6,7 +6,7 @@
 * Architecture
   * [Architecture Principles](https://github.com/Moustov/sw-craftsmanship-map/wiki/Architecture-Principles)
   * [Agile modeling](https://github.com/Moustov/sw-craftsmanship-map/wiki/Agile-modeling)
-  * [DDD]
+  * [DDD](https://github.com/Moustov/sw-craftsmanship-map/wiki/Domain-Driven-Design-(DDD))
 * [Software Craftsmanship Mindset]
 * [Deliberate practice]
 * [DevOps]
