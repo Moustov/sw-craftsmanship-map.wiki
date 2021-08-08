@@ -25,8 +25,18 @@
    * [Generalization Principle (GP)]
    * [Rule of Explicitness (RoE)]
   ## Modularization Principles
+   * [Model Principle (MP)]
+   * [High Cohesion (HC)]
+   * [Encapsulate the Concept that Varies (ECV)]
   ## Interface Design Principles 
+   * [Easy To Use And Hard To Misuse (EUHM)]
+   * [Principle Of Least Surprise (PLS)]
+   * [Uniformity Principle (UP)]
   ## Internal Module Design Principles
+   * [Information Hiding/Encapsulation (IH/E)]
+   * [Invariant Avoidance Principle]
+   * [Liskov Substitution Principle (LSP)]
+   * [Principle Of Separate Understandability (PSU)]
 # Agile modeling
  * [Model Storming]
  * [Set-Based Design]
