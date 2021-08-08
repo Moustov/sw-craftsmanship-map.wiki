@@ -1,4 +1,4 @@
-All domains are intertwined
+Avoid silos between domains
 
 ***
 
