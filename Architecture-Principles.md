@@ -1,4 +1,4 @@
-  ## General Principles 
+  ## General Architecture Principles 
    * [Law of Demeter (LoD)](https://github.com/Moustov/sw-craftsmanship-map/wiki/Law-of-Demeter-(LoD))
    * [Fail Fast (FF)](https://github.com/Moustov/sw-craftsmanship-map/wiki/Fail-Fast-(FF))
    * [Gall's Law](https://github.com/Moustov/sw-craftsmanship-map/wiki/Gall's-Law)
@@ -9,7 +9,7 @@
    * [More Is More Complex (MIMC) / Less is more / Miller's Law](https://github.com/Moustov/sw-craftsmanship-map/wiki/More-Is-More-Complex-(MIMC)---Less-is-more)
    * [Generalization Principle (GP)](https://github.com/Moustov/sw-craftsmanship-map/wiki/Generalization-Principle-(GP))
    * [Rule of Explicitness (RoE)]
-  ## Modularization Principles
+  ## Modularization Design Principles
    * [Model Principle (MP)]
    * [High Cohesion (HC)]
    * [Encapsulate the Concept that Varies (ECV)]
