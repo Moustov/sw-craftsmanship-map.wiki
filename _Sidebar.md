@@ -1,14 +1,20 @@
-* Coding
-  * [Unit testing](https://github.com/Moustov/sw-craftsmanship-map/wiki/Unit-testing)
-  * [Refactoring techniques]
-  * [Code Smells]
-  * [Code Review]
-* Architecture
-  * [Architecture Principles](https://github.com/Moustov/sw-craftsmanship-map/wiki/Architecture-Principles)
-  * [Agile modeling](https://github.com/Moustov/sw-craftsmanship-map/wiki/Agile-modeling)
-  * [DDD](https://github.com/Moustov/sw-craftsmanship-map/wiki/Domain-Driven-Design-(DDD))
+All domains are intertwined
+
+***
+
+* Engineering
+  * Coding
+    * [Unit testing](https://github.com/Moustov/sw-craftsmanship-map/wiki/Unit-testing)
+    * [Refactoring techniques]    
+    * [Code Smells]
+  * Architecture
+    * [Architecture Principles](https://github.com/Moustov/sw-craftsmanship-map/wiki/Architecture-Principles)
+    * [Agile modeling](https://github.com/Moustov/sw-craftsmanship-map/wiki/Agile-modeling)
+    * [DDD](https://github.com/Moustov/sw-craftsmanship-map/wiki/Domain-Driven-Design-(DDD))
+  * [DevOps]
+  * [Ideation]
+  * [Agile documentation]
+* [Reviewing]
+    * [Code Review]
 * [Software Craftsmanship Mindset]
 * [Deliberate practice]
-* [DevOps]
-* [Ideation]
-* [Agile documentation]
