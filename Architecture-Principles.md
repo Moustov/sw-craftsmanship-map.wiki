@@ -8,10 +8,10 @@
    * [More Is More Complex (MIMC) / Less is more / Miller's Law](https://github.com/Moustov/sw-craftsmanship-map/wiki/More-Is-More-Complex-(MIMC)---Less-is-more)
    * [Generalization Principle (GP)](https://github.com/Moustov/sw-craftsmanship-map/wiki/Generalization-Principle-(GP))
    * [Rule of Explicitness (RoE)]
-   * 𝕋𝕙𝕖 ‘𝕃𝕖𝕒𝕤𝕥’ 𝕡𝕣𝕚𝕟𝕔𝕚𝕡𝕝𝕖𝕤
+   * The "Least" principles
      * [The principle of Least Effort] (https://towardsdatascience.com/5-key-principles-of-software-architecture-e5379cb10fd5) 
      * [Principle Of Least Astonishment (PLA)] (https://towardsdatascience.com/5-key-principles-of-software-architecture-e5379cb10fd5)
-   * 𝕋𝕙𝕖 𝕡𝕣𝕚𝕟𝕔𝕚𝕡𝕝𝕖𝕤 𝕠𝕗 ‘𝔼𝕔𝕠𝕟𝕠𝕞𝕚𝕔𝕤’
+   * The principles of "Economics"
      * The principle of Opportunity Cost  (https://towardsdatascience.com/5-key-principles-of-software-architecture-e5379cb10fd5)
      * The principle of Last Responsible Moment (CoD)  (https://towardsdatascience.com/5-key-principles-of-software-architecture-e5379cb10fd5)
   ## Modularization Design Principles
