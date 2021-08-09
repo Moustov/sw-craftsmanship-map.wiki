@@ -3,18 +3,21 @@ Avoid silos between domains
 ***
 
 # Engineering
-  * Coding
+  * Coding area
     * [Unit testing](https://github.com/Moustov/sw-craftsmanship-map/wiki/Unit-testing)
     * [Refactoring techniques]    
     * [Code Smells]
-  * Architecture
+  * Architecture area
     * [Architecture Principles](https://github.com/Moustov/sw-craftsmanship-map/wiki/Architecture-Principles)
     * [Agile modeling](https://github.com/Moustov/sw-craftsmanship-map/wiki/Agile-modeling)
     * [DDD](https://github.com/Moustov/sw-craftsmanship-map/wiki/Domain-Driven-Design-(DDD))
-  * [DevOps]
-  * [Ideation]
-  * [Agile documentation]
-# [Reviewing]
+  * Ops area
+  * Business area
+  * Cross-domain area
+    * [DevOps]
+    * [Ideation]
+    * [Agile documentation]
+# [Testing & Reviewing]
   * [Code Review]
 # [Software Craftsmanship Mindset]
 # [Deliberate practice]
