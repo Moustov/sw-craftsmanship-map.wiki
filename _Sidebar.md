@@ -17,8 +17,9 @@ Avoid silos between domains
     * [DevOps]
     * [Ideation]
     * [Agile documentation]
-# [Testing & Reviewing]
+# [Testing & Reviewing](https://github.com/Moustov/sw-craftsmanship-map/wiki/Testing-&-Reviewing)
   * [Code Review]
   * [Test automation]
+  * [Testing techniques]
 # [Software Craftsmanship Mindset]
 # [Deliberate practice]
