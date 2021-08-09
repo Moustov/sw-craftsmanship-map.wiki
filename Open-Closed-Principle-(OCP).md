@@ -4,3 +4,4 @@
 * http://blog.cleancoder.com/uncle-bob/2014/05/12/TheOpenClosedPrinciple.html
 * https://drive.google.com/file/d/0BwhCYaYDn8EgN2M5MTkwM2EtNWFkZC00ZTI3LWFjZTUtNTFhZGZiYmUzODc1/view?resourcekey=0-FsS837CGML599A_o5D-nAw
 * https://cleancoders.com/episode/clean-code-episode-10
+* http://principles-wiki.net/principles:encapsulate_the_concept_that_varies?redirect=1
