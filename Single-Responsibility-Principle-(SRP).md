@@ -3,6 +3,6 @@
 > Variants and Alternative Names
 > * One Responsibility Rule
 > * Separation of Concerns (this originally was a broader term but is mostly used just like SRP)
-* [Robert C Martin - The Single Responsibility Principle](https://www.youtube.com/watch?v=Gt0M_OHKhQE)
+* :movie_camera: [Robert C Martin - The Single Responsibility Principle](https://www.youtube.com/watch?v=Gt0M_OHKhQE)
 * https://en.wikipedia.org/wiki/Single-responsibility_principle
 
