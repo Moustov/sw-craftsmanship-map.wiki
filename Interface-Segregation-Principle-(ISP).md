@@ -1,3 +1,5 @@
+:metro:
+
 # Description
 * https://en.wikipedia.org/wiki/Interface_segregation_principle
 > no client should be forced to depend on methods it does not use
