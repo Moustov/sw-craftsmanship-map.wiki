@@ -1,3 +1,4 @@
+# Description
 * https://devopedia.org/solid-design-principles
 * http://principles-wiki.net/collections:solid
 > * [Single Responsibility Principle (SRP)](https://github.com/Moustov/sw-craftsmanship-map/wiki/Single-Responsibility-Principle-(SRP))
@@ -9,3 +10,4 @@
 * https://en.wikipedia.org/wiki/SOLID
 * http://butunclebob.com/ArticleS.UncleBob.PrinciplesOfOod
 * :movie_camera: Uncle Bob SOLID principles: https://www.youtube.com/watch?v=zHiWqnTWsn4
+#Related knowledge
