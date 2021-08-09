@@ -1,1 +1,2 @@
 * The History of Software Testing : http://www.testingreferences.com/testinghistory.php
+* Swiss cheese model : http://www.eurocontrol.int/eec/gallery/content/public/document/eec/report/2006/017_Swiss_Cheese_Model.pdf
