@@ -1,3 +1,5 @@
+:metro:
+
 * Originally described by Kent Beck - 2003 in ["Test-Driven Development by Example"](https://www.amazon.fr/Test-Driven-Development-Kent-Beck/dp/0321146530)
 * David Tanzer: https://www.devteams.at/red_green/2019/04/08/red_green_part_6_triangulation.html
 > How can you determine that your production code does the right thing when it also hides the implementation and internal state, as it should?
