@@ -8,4 +8,4 @@
 * https://en.wikipedia.org/wiki/Single-responsibility_principle
 
 # Related knowledge
-* https://github.com/Moustov/sw-craftsmanship-map/wiki/SOLID-Principles
+* [SOLID Principles](https://github.com/Moustov/sw-craftsmanship-map/wiki/SOLID-Principles)
