@@ -1,3 +1,5 @@
+:metro:
+
 # Description
 * http://principles-wiki.net/principles:single_responsibility_principle
 > There should never be more than one reason for a module to change.
