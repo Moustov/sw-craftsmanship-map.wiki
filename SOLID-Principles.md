@@ -8,4 +8,4 @@
 > * ![OOD map principles](http://principles-wiki.net/_media/collections:ood_principle_language.png?w=500&tok=013d5c)
 * https://en.wikipedia.org/wiki/SOLID
 * http://butunclebob.com/ArticleS.UncleBob.PrinciplesOfOod
-* Uncle Bob SOLID principles: https://www.youtube.com/watch?v=zHiWqnTWsn4
+* :movie_camera: Uncle Bob SOLID principles: https://www.youtube.com/watch?v=zHiWqnTWsn4
