@@ -32,6 +32,12 @@
    * [Explicit Dependencies] https://blog.jacobsdata.com/2020/01/27/basic-concepts-of-software-design-and-architecture
    * [Loose Coupling] https://blog.jacobsdata.com/2020/01/27/basic-concepts-of-software-design-and-architecture
    * [Separation of Concerns] https://blog.jacobsdata.com/2020/01/27/basic-concepts-of-software-design-and-architecture
+   * [Release Reuse Equivalency Principle (REP)]  http://butunclebob.com/ArticleS.UncleBob.PrinciplesOfOod - The granule of reuse is the granule of release.
+   * [Common Closure Principle (CCP)]  http://butunclebob.com/ArticleS.UncleBob.PrinciplesOfOod - Classes that change together are packaged together.
+   * [Common Reuse Principle (CRP)]  http://butunclebob.com/ArticleS.UncleBob.PrinciplesOfOod - Classes that are used together are packaged together
+   * [Acyclic Dependencies Principle (ADP)]  http://butunclebob.com/ArticleS.UncleBob.PrinciplesOfOod - The dependency graph of packages must have no cycles.
+   * [Stable Dependencies Principle (SDP)] http://butunclebob.com/ArticleS.UncleBob.PrinciplesOfOod - Depend in the direction of stability.
+   * [Stable Abstractions Principle (SAP)] http://butunclebob.com/ArticleS.UncleBob.PrinciplesOfOod - Abstractness increases with stability.
   ## Interface Design Principles 
    * [Easy To Use And Hard To Misuse (EUHM)]
    * [Principle Of Least Surprise (PLS)]
