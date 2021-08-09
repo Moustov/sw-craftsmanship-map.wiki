@@ -1,3 +1,4 @@
+# Description
 * http://principles-wiki.net/principles:single_responsibility_principle
 > There should never be more than one reason for a module to change.
 > Variants and Alternative Names
@@ -6,3 +7,5 @@
 * :movie_camera: [Robert C Martin - The Single Responsibility Principle](https://www.youtube.com/watch?v=Gt0M_OHKhQE)
 * https://en.wikipedia.org/wiki/Single-responsibility_principle
 
+# Related knowledge
+* https://github.com/Moustov/sw-craftsmanship-map/wiki/SOLID-Principles
