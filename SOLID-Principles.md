@@ -10,4 +10,5 @@
 * https://en.wikipedia.org/wiki/SOLID
 * http://butunclebob.com/ArticleS.UncleBob.PrinciplesOfOod
 * :movie_camera: Uncle Bob SOLID principles: https://www.youtube.com/watch?v=zHiWqnTWsn4
-#Related knowledge
+
+# Related knowledge
