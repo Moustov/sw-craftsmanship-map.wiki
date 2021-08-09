@@ -45,5 +45,5 @@
   ## Internal Module Design Principles
    * [Information Hiding/Encapsulation (IH/E)]
    * [Invariant Avoidance Principle]
-   * [Liskov Substitution Principle (LSP)]
+   * [Liskov Substitution Principle (LSP)](https://github.com/Moustov/sw-craftsmanship-map/wiki/Liskov-Substitution-Principle-(LSP))
    * [Principle Of Separate Understandability (PSU)]
