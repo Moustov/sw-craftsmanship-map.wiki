@@ -19,5 +19,6 @@ Avoid silos between domains
     * [Agile documentation]
 # [Testing & Reviewing]
   * [Code Review]
+  * [Test automation]
 # [Software Craftsmanship Mindset]
 # [Deliberate practice]
