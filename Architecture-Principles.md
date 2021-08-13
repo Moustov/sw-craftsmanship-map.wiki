@@ -7,7 +7,7 @@
    * [Don't Repeat Yourself (DRY)](https://github.com/Moustov/sw-craftsmanship-map/wiki/Don't-Repeat-Yourself-(DRY))
    * [More Is More Complex (MIMC) / Less is more / Miller's Law](https://github.com/Moustov/sw-craftsmanship-map/wiki/More-Is-More-Complex-(MIMC)---Less-is-more)
    * [Postel's Law](https://github.com/Moustov/sw-craftsmanship-map/wiki/Postel's-Law-(The-Robustness-Principle))
-   * [Persistence Ignorance] https://blog.jacobsdata.com/2020/01/27/basic-concepts-of-software-design-and-architecture
+   * [Persistence Ignorance](https://github.com/Moustov/sw-craftsmanship-map/wiki/Persistence-Ignorance)
    * [Generalization Principle (GP)/Abstractions Live Longer Than Details](https://github.com/Moustov/sw-craftsmanship-map/wiki/Generalization-Principle-(GP))
    * [Rule of Explicitness (RoE)] vs [Convention Over Configuration] https://blog.jacobsdata.com/2020/01/27/basic-concepts-of-software-design-and-architecture
    * The "Least" principles
