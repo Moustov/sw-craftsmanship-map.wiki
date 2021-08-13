@@ -15,9 +15,7 @@
      * [Principle Of Least Astonishment (PLA)] https://towardsdatascience.com/5-key-principles-of-software-architecture-e5379cb10fd5
    * The principles of "Economics"
      * The principle of Opportunity Cost  (https://towardsdatascience.com/5-key-principles-of-software-architecture-e5379cb10fd5)
-     * The principle of Last Responsible Moment (CoD)  
-       * https://towardsdatascience.com/5-key-principles-of-software-architecture-e5379cb10fd5
-       * vs DOGBITE (Do It Or Get Bitten In The End) https://blog.jacobsdata.com/2020/01/27/basic-concepts-of-software-design-and-architecture
+     * [The principle of Last Responsible Moment (CoD)](https://github.com/Moustov/sw-craftsmanship-map/wiki/Principle-of-Last-Responsible-Moment-(CoD)) 
   ## Modularization Design Principles
    * [Model Principle (MP)]
    * [High Cohesion (HC)] 
