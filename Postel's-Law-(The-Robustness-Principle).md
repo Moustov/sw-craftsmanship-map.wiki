@@ -1,3 +1,5 @@
+:metro:
+
 * https://blog.jacobsdata.com/2020/01/27/basic-concepts-of-software-design-and-architecture
 > methods should be very accepting of their input and very specific of their output.
 * http://principles-wiki.net/principles:postel_s_law
