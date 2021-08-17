@@ -14,3 +14,4 @@
 * :movie_camera: Uncle Bob SOLID principles: https://www.youtube.com/watch?v=zHiWqnTWsn4
 
 # Related knowledge
+   * [Keep It Simple Stupid (KISS)](https://github.com/Moustov/sw-craftsmanship-map/wiki/Keep-It-Simple-Stupid-(KISS))
