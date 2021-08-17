@@ -1,2 +1,4 @@
+:metro:
+
 * https://blog.jacobsdata.com/2020/01/27/basic-concepts-of-software-design-and-architecture
 > follows logically from the [Dependency Inversion principle](https://github.com/Moustov/sw-craftsmanship-map/wiki/Dependency-Inversion-Principle-(DIP)), and it simply states that systems should be agnostic of their underlying data store, whether that's a database somewhere, the file system, or some kind of storage medium that has yet to be invented. This is a principle that seems great on paper, but in practice is difficult to achieve without ending up with leaky abstractions, which is to say, details of the underlying data store being exposed through an interface that it's abstracted behind.
