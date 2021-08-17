@@ -1,6 +1,5 @@
 :metro:
 
-# Description
 * https://devopedia.org/solid-design-principles
 * http://principles-wiki.net/collections:solid
 > * [Single Responsibility Principle (SRP)](https://github.com/Moustov/sw-craftsmanship-map/wiki/Single-Responsibility-Principle-(SRP))
@@ -12,8 +11,3 @@
 * https://en.wikipedia.org/wiki/SOLID
 * http://butunclebob.com/ArticleS.UncleBob.PrinciplesOfOod
 * :movie_camera: Uncle Bob SOLID principles: https://www.youtube.com/watch?v=zHiWqnTWsn4
-
-# Related knowledge
-   * [Keep It Simple Stupid (KISS)](https://github.com/Moustov/sw-craftsmanship-map/wiki/Keep-It-Simple-Stupid-(KISS))
-   * [More Is More Complex (MIMC) / Less is more / Miller's Law](https://github.com/Moustov/sw-craftsmanship-map/wiki/More-Is-More-Complex-(MIMC)---Less-is-more)
-   * [Don't Repeat Yourself (DRY)](https://github.com/Moustov/sw-craftsmanship-map/wiki/Don't-Repeat-Yourself-(DRY))
