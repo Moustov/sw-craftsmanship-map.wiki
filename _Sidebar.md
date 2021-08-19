@@ -22,4 +22,5 @@ Avoid silos between domains
   * [Test automation]
   * [Testing techniques]
 # [Software Craftsmanship Mindset]
+  * The Boy Scout Rule
 # [Deliberate practice]
