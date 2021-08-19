@@ -13,6 +13,7 @@ Avoid silos between domains
     * [DDD](https://github.com/Moustov/sw-craftsmanship-map/wiki/Domain-Driven-Design-(DDD))
   * Ops area
   * Business area
+  * Naming as a Process
   * Cross-domain area
     * [DevOps]
     * [Ideation]
