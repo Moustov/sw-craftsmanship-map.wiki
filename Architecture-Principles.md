@@ -45,3 +45,5 @@
    * [Invariant Avoidance Principle]
    * [Liskov Substitution Principle (LSP)](https://github.com/Moustov/sw-craftsmanship-map/wiki/Liskov-Substitution-Principle-(LSP))
    * [Principle Of Separate Understandability (PSU)]
+
+* Single Point Of Truth - SPOT
