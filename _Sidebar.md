@@ -11,6 +11,7 @@ Avoid silos between domains
     * [Architecture Principles](https://github.com/Moustov/sw-craftsmanship-map/wiki/Architecture-Principles)
     * [Agile modeling](https://github.com/Moustov/sw-craftsmanship-map/wiki/Agile-modeling)
     * [DDD](https://github.com/Moustov/sw-craftsmanship-map/wiki/Domain-Driven-Design-(DDD))
+    * Design Patterns of GoF
   * Ops area
   * Business area
   * Naming as a Process
