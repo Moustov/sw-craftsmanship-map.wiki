@@ -7,7 +7,9 @@
 >   * [Bounded Context]
 >   * [Generic Subdomain]
 >   * [Supporting Subdomains]
-> * [Context Map]
+> * [Context Map] 
+https://github.com/ddd-crew/context-mapping
+https://medium.com/ingeniouslysimple/context-mapping-in-domain-driven-design-9063465d2eb8
 >   * [Partnership]
 >   * [Shared Kernel]
 >   * [Customer/Supplier]
